@@ -174,3 +174,6 @@ footer#guide .credits { align-items: center; padding-top: 12px; }
   #movie { max-width: min(1250px, calc((100svh - var(--head-space) - var(--padb) - 9svh - 86px) * 16 / 9)); }
 }
 
+@media (min-width:1024px) {
+  footer#guide > .wrap { row-gap: var(--s-6); }
+}
